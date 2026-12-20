@@ -7,7 +7,7 @@ mockk = "1.14.11"
 junit-jupiter = "5.13.4"
 junit-platform = "1.14.4"
 jvm = "25"
-ktlint-plugin = "14.2.0"
+ktlint-plugin = "15.0.1"
 ktlint-cli = "1.5.0"
 kover = "0.9.11"
 
